@@ -1,0 +1,14 @@
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\bin\Debug\net10.0\HomeTask.exe
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\bin\Debug\net10.0\HomeTask.deps.json
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\bin\Debug\net10.0\HomeTask.runtimeconfig.json
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\bin\Debug\net10.0\HomeTask.dll
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\bin\Debug\net10.0\HomeTask.pdb
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\obj\Debug\net10.0\HomeTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\obj\Debug\net10.0\HomeTask.AssemblyInfoInputs.cache
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\obj\Debug\net10.0\HomeTask.AssemblyInfo.cs
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\obj\Debug\net10.0\HomeTask.csproj.CoreCompileInputs.cache
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\obj\Debug\net10.0\HomeTask.dll
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\obj\Debug\net10.0\refint\HomeTask.dll
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\obj\Debug\net10.0\HomeTask.pdb
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\obj\Debug\net10.0\HomeTask.genruntimeconfig.cache
+C:\Users\Muhammad\Desktop\9 02 26\HomeTask\obj\Debug\net10.0\ref\HomeTask.dll
